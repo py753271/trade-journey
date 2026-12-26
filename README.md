@@ -1,6 +1,6 @@
 # Trade Journey | Trading Journal & AI Mentor
 
-Trade Journey is a free, open-source, offline-first **trade journal and trading journal app** for forex, gold and other commodities, crypto, and indices. Log trades, analyze performance, track trading psychology and rule adherence, and review chart screenshots on your own device.
+Trade Journey is a free, open-source, offline-first **trading journal** for forex, gold and other commodities, crypto, and indices. Log trades, analyze performance, track trading psychology and rule adherence, and review chart screenshots on your own device.
 
 [Open web app](https://trade-journey-trading-journal-web.vercel.app) · [Download for Android or Windows](https://github.com/py753271/trade-journey-trading-journal/releases/tag/v1.7) · [QA and security test report](docs/QA-v1.7.md) · [MIT license](LICENSE)
 
