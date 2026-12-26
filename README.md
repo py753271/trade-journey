@@ -1,6 +1,21 @@
-# Trade Journey
+# Trade Journey | Trading Journal & AI Mentor
 
-A local-first, responsive personal trading journal for forex, commodities, crypto and indices. It stores trades, screenshots, rules and editable educational notes on the user's own device. It includes offline chart screenshot extraction and review, plus an optional free-model AI mentor and official index-news headlines.
+Trade Journey is a free, open-source, offline-first **trade journal and trading journal app** for forex, gold and other commodities, crypto, and indices. Log trades, analyze performance, track trading psychology and rule adherence, and review chart screenshots on your own device.
+
+[Download for Android or Windows](https://github.com/py753271/trade-journey/releases/tag/v1.7) · [QA and security test report](docs/QA-v1.7.md) · [MIT license](LICENSE)
+
+## Features
+
+- **Trade logging:** enter positions, trading sessions, outcomes, screenshots and lessons.
+- **Offline screenshot OCR:** extracts supported TradingView chart details using a bundled Tesseract model; review extracted fields before saving.
+- **Trading analytics:** win/loss, rule adherence, true averages and performance by instrument; review saved trades and identify patterns.
+- **AI trading mentor:** optional OpenRouter integration for journal review, independent questions, practical improvement advice and contextual official news.
+- **Local-first privacy:** local journal storage, encrypted native API keys, backup/import and export. No account required; online AI is optional.
+- **Cross-platform:** Android APK, portable Windows x64 desktop app and responsive browser/PWA source.
+
+## Technology
+
+Vanilla JavaScript, HTML/CSS, IndexedDB, Tesseract.js, Android (Java), Electron, optional OpenRouter API, and automated regression/security tests.
 
 **This source distribution is clean.** No personal trades, screenshots, backups, accounts, API keys or signing keys are included. Each fresh installation has an empty trade list and empty custom rules; generic editable educational notes are included. Do not distribute your exported journal backups or your application-data folder.
 
@@ -26,8 +41,8 @@ The AI mentor requests explicit consent before sharing selected journal summarie
 - Windows: `scripts/build-windows.sh` packages the shared assets into a pinned Electron 45.8.2 Windows-x64 distribution. Download Electron from the official release and verify the release checksum before packaging. For development copy `assets` into `windows/assets` and run `npm install && npm start` inside `windows`.
 - `npm test` runs focused free-only request and news-route guard tests. For browser QA, install Playwright as a development-only dependency and run `node tests/browser-smoke.cjs 1366 768 full` (uses synthetic records and a mocked API). See `docs/QA.md`.
 
-This repository holds the v1.7 source. Release binaries belong in GitHub Releases, not in source control. The project remains private pending a decision on its open-source license. Host `web/` using an HTTPS static host if desired.
+This repository holds the v1.7 application source. Download verified release binaries from [GitHub Releases](https://github.com/py753271/trade-journey/releases/tag/v1.7). Host `web/` using an HTTPS static host if desired.
 
 ## Software licensing
 
-Third-party notices for Tesseract and its English OCR assets are kept with the bundled assets; Electron/Chromium release notices must accompany Windows binaries. A project open-source license has not yet been selected by the owner. See `LICENSE-PENDING.md`.
+Original Trade Journey code and documentation are available under the [MIT License](LICENSE). Copyright (c) 2026 Pradeep Yadav (py753271). Third-party components retain their respective licenses and copyright notices; see the notices bundled with Tesseract and its English OCR assets, as well as the Electron/Chromium notices in `docs/`. The MIT license does not supersede those third-party licenses.
