@@ -2,7 +2,7 @@
 
 Trade Journey is a free, open-source, offline-first **trade journal and trading journal app** for forex, gold and other commodities, crypto, and indices. Log trades, analyze performance, track trading psychology and rule adherence, and review chart screenshots on your own device.
 
-[Download for Android or Windows](https://github.com/py753271/trade-journey/releases/tag/v1.7) · [QA and security test report](docs/QA-v1.7.md) · [MIT license](LICENSE)
+[Download for Android or Windows](https://github.com/py753271/trade-journey-trading-journal/releases/tag/v1.7) · [QA and security test report](docs/QA-v1.7.md) · [MIT license](LICENSE)
 
 ## Features
 
@@ -41,7 +41,7 @@ The AI mentor requests explicit consent before sharing selected journal summarie
 - Windows: `scripts/build-windows.sh` packages the shared assets into a pinned Electron 45.8.2 Windows-x64 distribution. Download Electron from the official release and verify the release checksum before packaging. For development copy `assets` into `windows/assets` and run `npm install && npm start` inside `windows`.
 - `npm test` runs focused free-only request and news-route guard tests. For browser QA, install Playwright as a development-only dependency and run `node tests/browser-smoke.cjs 1366 768 full` (uses synthetic records and a mocked API). See `docs/QA.md`.
 
-This repository holds the v1.7 application source. Download verified release binaries from [GitHub Releases](https://github.com/py753271/trade-journey/releases/tag/v1.7). Host `web/` using an HTTPS static host if desired.
+This repository holds the v1.7 application source. Download verified release binaries from [GitHub Releases](https://github.com/py753271/trade-journey-trading-journal/releases/tag/v1.7). Host `web/` using an HTTPS static host if desired.
 
 ## Software licensing
 
