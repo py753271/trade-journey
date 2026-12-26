@@ -4,6 +4,16 @@ Trade Journey is a free, open-source, offline-first **trade journal and trading 
 
 [Download for Android or Windows](https://github.com/py753271/trade-journey-trading-journal/releases/tag/v1.7) · [QA and security test report](docs/QA-v1.7.md) · [MIT license](LICENSE)
 
+## Screenshots
+
+These views show a synthetic example trade, not personal trading data.
+
+### Dashboard
+![Dashboard with a synthetic sample trade](docs/trade-journey-dashboard.png)
+
+### Review
+![Review with a synthetic sample trade](docs/trade-journey-review.png)
+
 ## Features
 
 - **Trade logging:** enter positions, trading sessions, outcomes, screenshots and lessons.
