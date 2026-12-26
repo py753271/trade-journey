@@ -1,0 +1,3 @@
+e862c019d864c0acb6a9ea2af00067fa639da51be31b85dfa0b120e7f1320ce3  Trade-Journal-Community-v1.2.apk
+967afb03b6065cbd5f87a677cf692640ef48d10dec7abde7c41d8d8c754fca3b  Trade-Journal-Community-Windows-v1.2-x64.zip
+e9be7a1fddf873ca70ac8ad7b2f6ee14edeaf1abd8f503e02fe5a5a7a0ef2e2c  Trade-Journal-Community-Web-v1.2.zip

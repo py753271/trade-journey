@@ -1,0 +1,25 @@
+# Build products and dependency caches
+node_modules/
+dist/
+build/
+.gradle/
+*.apk
+*.exe
+*.zip
+*.log
+
+# Never commit personal data or credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+pass.txt
+signing/
+backups/
+*.sqlite
+*.sqlite3
+*.db

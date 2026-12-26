@@ -1,0 +1,14 @@
+{
+  "name": "trade-journal-community-source",
+  "version": "1.7.0",
+  "private": true,
+  "description": "Local-first trading journal source and optional local web host",
+  "scripts": {
+    "start": "node server.cjs",
+    "build:web": "python3 scripts/build-web.py",
+    "test": "node tests/security.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

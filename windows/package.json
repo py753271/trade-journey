@@ -1,0 +1,14 @@
+{
+  "name": "trade-journal-community",
+  "productName": "Trade Journey",
+  "version": "1.7.0",
+  "description": "Local-first trading journal",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  }
+}
